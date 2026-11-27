@@ -13,6 +13,7 @@ import {
   ServiceProcess,
   ServiceFaq,
   ServiceCta,
+  ServiceVideos,
 } from './sections';
 
 /**
@@ -36,6 +37,7 @@ export function ServicePage({ slug }: { slug: ServiceSlug }) {
       <ServiceWhoItsFor slug={slug} />
       <ServiceCapabilities capabilities={area.capabilities} />
       <ServiceProcess craft={media?.craft} />
+      <ServiceVideos slug={slug} />
       <RelatedWork cases={casesForService(slug)} />
       <ServiceFaq />
       <ServiceCta />

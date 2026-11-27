@@ -8,8 +8,10 @@ import {
   SplitText,
   EditorialImage,
   ParallaxImage,
+  VideoWords,
 } from '@/components/ui';
 import { Process, ClosingCta } from '@/features/home/sections';
+import { VIDEO } from '@/lib/video';
 import {
   ROUTES,
   SERVICE_AREAS,
@@ -31,6 +33,7 @@ export function AboutPage() {
     <>
       <AboutHero />
       <Biography />
+      <AboutVideos />
       <Philosophy />
       <Practice />
       <Process />
@@ -119,6 +122,23 @@ function Biography() {
         </Grid>
       </Container>
     </Section>
+  );
+}
+
+/* ── In her words — two talking pieces: her story and what sets it apart ──── */
+function AboutVideos() {
+  const t = useTranslations('video');
+  return (
+    <VideoWords
+      eyebrow={t('eyebrow')}
+      heading={t('aboutHeading')}
+      playLabel={t('play')}
+      background="cream"
+      items={[
+        { video: VIDEO.renacer, title: t('clips.renacer') },
+        { video: VIDEO.historia, title: t('clips.historia') },
+      ]}
+    />
   );
 }
 

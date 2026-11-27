@@ -4,6 +4,12 @@ export { ParallaxImage, type ParallaxImageProps } from './parallax-image';
 export { Parallax, type ParallaxProps } from './parallax';
 export { Sticky, type StickyProps } from './sticky';
 export { WhatsAppButton } from './whatsapp-button';
+export { VideoFeature, type VideoFeatureProps } from './video-feature';
+export {
+  VideoWords,
+  type VideoWordsProps,
+  type VideoWordsItem,
+} from './video-words';
 export { Magnetic, type MagneticProps } from './magnetic';
 export {
   Ph,

@@ -9,3 +9,4 @@ export { FeaturedWork } from './featured-work';
 export { FaqPreview } from './faq-preview';
 export { ClosingCta } from './closing-cta';
 export { Contact } from './contact';
+export { WordsFromLaura } from './words';

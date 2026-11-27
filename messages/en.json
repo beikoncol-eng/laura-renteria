@@ -537,5 +537,24 @@
     "body": "We're on it. If it's urgent, write to",
     "cta": "Try again"
   },
-  "loading": "One moment…"
+  "loading": "One moment…",
+  "video": {
+    "eyebrow": "On video",
+    "play": "Play",
+    "homeHeading": "In her words",
+    "aboutHeading": "Her story, in her words",
+    "servicesHeading": "Laura explains",
+    "clips": {
+      "renacer": "On starting over — and not giving up",
+      "historia": "Your story sets you apart",
+      "coherencia": "Consistency is what sells",
+      "diagnostico": "I can read your brand in minutes",
+      "estrategia": "It isn’t the product — it’s the structure",
+      "comunidad": "People buy connection, not product",
+      "activaciones": "Activations that pay for themselves",
+      "experiencias": "Marketing is emotional now",
+      "presencia": "What people judge in 3 seconds",
+      "proyeccion": "It’s not what you wear — it’s how you carry it"
+    }
+  }
 }

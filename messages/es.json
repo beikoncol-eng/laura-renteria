@@ -537,5 +537,24 @@
     "body": "Estamos en ello. Si necesitas algo urgente, escríbeme a",
     "cta": "Intentar de nuevo"
   },
-  "loading": "Un momento…"
+  "loading": "Un momento…",
+  "video": {
+    "eyebrow": "En video",
+    "play": "Reproducir",
+    "homeHeading": "En sus palabras",
+    "aboutHeading": "Su historia, en sus palabras",
+    "servicesHeading": "Laura lo explica",
+    "clips": {
+      "renacer": "Sobre renacer y no rendirse",
+      "historia": "Tu historia te diferencia",
+      "coherencia": "La coherencia es lo que vende",
+      "diagnostico": "Veo tu marca en minutos",
+      "estrategia": "No es el producto, es la estructura",
+      "comunidad": "La gente compra conexión, no producto",
+      "activaciones": "Activaciones que se pagan solas",
+      "experiencias": "El marketing ya es emocional",
+      "presencia": "Lo que juzgan en 3 segundos",
+      "proyeccion": "No es lo que usas, es cómo lo llevas"
+    }
+  }
 }

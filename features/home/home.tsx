@@ -10,6 +10,7 @@ import {
   FaqPreview,
   ClosingCta,
   Contact,
+  WordsFromLaura,
 } from './sections';
 
 /**
@@ -29,6 +30,7 @@ export function Home() {
       <Hero />
       <Manifesto />
       <About />
+      <WordsFromLaura />
       <EditorialLine which="a" />
       <ServicesOverview />
       <EditorialBreak />
