@@ -8,9 +8,9 @@ import type { ServiceSlug } from '@/lib/domain';
  * belong to. Areas without a relevant clip (web design) render nothing.
  */
 const SERVICE_VIDEOS: Partial<Record<ServiceSlug, VideoKey[]>> = {
-  'creative-direction': ['coherencia', 'diagnostico', 'estrategia'],
-  'digital-marketing': ['comunidad', 'activaciones', 'experiencias'],
-  'image-consulting': ['presencia', 'proyeccion'],
+  'creative-direction': ['diagnostico'],
+  'digital-marketing': ['comunidad'],
+  'image-consulting': ['presencia'],
 };
 
 export function ServiceVideos({ slug }: { slug: ServiceSlug }) {

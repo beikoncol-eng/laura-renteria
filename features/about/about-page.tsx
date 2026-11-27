@@ -134,10 +134,7 @@ function AboutVideos() {
       heading={t('aboutHeading')}
       playLabel={t('play')}
       background="cream"
-      items={[
-        { video: VIDEO.renacer, title: t('clips.renacer') },
-        { video: VIDEO.historia, title: t('clips.historia') },
-      ]}
+      items={[{ video: VIDEO.renacer, title: t('clips.renacer') }]}
     />
   );
 }
